@@ -1,6 +1,6 @@
-package com.vqexhud.hud;
+package com.veqxhud.hud;
 
-import com.vqexhud.config.HudConfig;
+import com.veqxhud.config.HudConfig;
 import java.util.ArrayDeque;
 import java.util.Deque;
 

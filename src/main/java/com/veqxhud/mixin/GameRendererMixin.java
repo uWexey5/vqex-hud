@@ -1,6 +1,6 @@
-package com.vqexhud.mixin;
+package com.veqxhud.mixin;
 
-import com.vqexhud.config.HudConfig;
+import com.veqxhud.config.HudConfig;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.render.GameRenderer;
 import net.minecraft.client.util.Window;

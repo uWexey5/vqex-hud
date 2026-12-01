@@ -1,8 +1,8 @@
-package com.vqexhud.screen;
+package com.veqxhud.screen;
 
-import com.vqexhud.config.HudConfig;
-import com.vqexhud.hud.HudElement;
-import com.vqexhud.render.HudOverlayRenderer;
+import com.veqxhud.config.HudConfig;
+import com.veqxhud.hud.HudElement;
+import com.veqxhud.render.HudOverlayRenderer;
 import net.minecraft.client.gui.DrawableHelper;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.gui.widget.ButtonWidget;

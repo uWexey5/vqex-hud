@@ -1,4 +1,4 @@
-package com.vqexhud.hud;
+package com.veqxhud.hud;
 
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawableHelper;

@@ -1,8 +1,8 @@
-package com.vqexhud.render;
+package com.veqxhud.render;
 
-import com.vqexhud.hud.CpsHud;
-import com.vqexhud.hud.FpsHud;
-import com.vqexhud.hud.HudElement;
+import com.veqxhud.hud.CpsHud;
+import com.veqxhud.hud.FpsHud;
+import com.veqxhud.hud.HudElement;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.util.math.MatrixStack;
 import java.util.List;

@@ -1,4 +1,4 @@
-package com.vqexhud.config;
+package com.veqxhud.config;
 
 public class HudConfig {
     // Menü ve HUD durumları

@@ -1,10 +1,10 @@
-package com.vqexhud;
+package com.veqxhud;
 
-import com.vqexhud.config.HudConfig;
-import com.vqexhud.hud.CpsHud;
-import com.vqexhud.hud.FpsHud;
-import com.vqexhud.render.HudOverlayRenderer;
-import com.vqexhud.screen.VqexMenuScreen;
+import com.veqxhud.config.HudConfig;
+import com.veqxhud.hud.CpsHud;
+import com.veqxhud.hud.FpsHud;
+import com.veqxhud.render.HudOverlayRenderer;
+import com.veqxhud.screen.VqexMenuScreen;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;

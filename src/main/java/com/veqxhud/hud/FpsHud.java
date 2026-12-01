@@ -1,6 +1,6 @@
-package com.vqexhud.hud;
+package com.veqxhud.hud;
 
-import com.vqexhud.config.HudConfig;
+import com.veqxhud.config.HudConfig;
 import net.minecraft.client.MinecraftClient;
 
 public class FpsHud extends HudElement {

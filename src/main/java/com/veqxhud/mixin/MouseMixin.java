@@ -1,6 +1,6 @@
-package com.vqexhud.mixin;
+package com.veqxhud.mixin;
 
-import com.vqexhud.hud.CpsHud;
+import com.veqxhud.hud.CpsHud;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.Mouse;
 import org.spongepowered.asm.mixin.Mixin;

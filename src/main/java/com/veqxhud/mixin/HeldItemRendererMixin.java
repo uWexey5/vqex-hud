@@ -1,6 +1,6 @@
-package com.vqexhud.mixin;
+package com.veqxhud.mixin;
 
-import com.vqexhud.config.HudConfig;
+import com.veqxhud.config.HudConfig;
 import net.minecraft.client.network.AbstractClientPlayerEntity;
 import net.minecraft.client.render.VertexConsumerProvider;
 import net.minecraft.client.render.item.HeldItemRenderer;
